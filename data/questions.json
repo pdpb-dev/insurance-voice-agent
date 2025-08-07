@@ -1,0 +1,44 @@
+[
+  {
+    "step": 0,
+    "id": "greeting",
+    "audio": "greeting.mp3",
+    "transcript": "Hello! Are you ready to begin?",
+    "transitions": {
+      "positive": 1,
+      "negative": 2,
+      "fallback": "llm"
+    }
+  },
+  {
+    "step": 1,
+    "id": "smoking-status",
+    "audio": "smoker_or_nonsmoker.mp3",
+    "transcript": "Do you smoke or are you a non-smoker?",
+    "transitions": {
+      "positive": 3,
+      "fallback": "llm"
+    }
+  },
+  {
+    "step": 2,
+    "id": "repeat-greeting",
+    "audio": "greeting_clearer_slower.mp3",
+    "transcript": "Sorry, let me repeat. Are you ready to begin?",
+    "transitions": {
+      "positive": 1,
+      "negative": 2,
+      "fallback": "llm"
+    }
+  },
+   {
+    "step": 3,
+    "id": "bithdate-capture",
+    "audio": "birthdate.mp3",
+    "transcript": "whats your birthdate?",
+    "transitions": {
+      "positive":"transition_to_actual_agent",
+      "fallback": "llm"
+    }
+  }
+]

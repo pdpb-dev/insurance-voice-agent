@@ -1,0 +1,21 @@
+audio_prompts:
+  opening:
+    file: "greeting-v1.mp3"
+
+  repeat_opening:
+    file: "greeting_clearer_slower.mp3"
+
+  after_positive:
+    file: "smoker_non_smoker-v1.mp3"
+
+  ask_smoker:
+    file: "smoker_non_smoker-v1.mp3"
+
+  ask_birthdate:
+    file: "date_of_birth-v1.mp3"
+
+  reassure_smoking_status:
+    file: "smoker_non_smoker_repeat-v1.mp3"
+
+  end:
+    file: "transfer_to_agent-v1.mp3"
